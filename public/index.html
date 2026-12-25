@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101a2b" />
+  <meta name="description" content="Transmate — evidence-led legacy modernization and engineering artifacts." />
+  <title>Transmate | Legacy Modernization Workbench</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div><div class="brand-name">transmate<span>™</span></div><div class="brand-caption">MODERNIZATION WORKBENCH</div></div>
+      </div>
+      <div class="workspace-switcher">
+        <div class="workspace-icon">NC</div>
+        <div class="workspace-copy"><strong id="workspace-name">Northstar Commerce</strong><small>Modernization workspace</small></div>
+        <span class="chevron">⌄</span>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span> Command centre <span class="nav-count">01</span></button>
+        <button class="nav-item" data-view="intake"><span class="nav-icon">↥</span> Intake & discovery</button>
+        <button class="nav-item" data-view="functional"><span class="nav-icon">◇</span> Functional design</button>
+        <button class="nav-item" data-view="architecture"><span class="nav-icon">⌘</span> Architecture studio</button>
+        <button class="nav-item" data-view="nfr"><span class="nav-icon">◈</span> NFR & planning</button>
+        <button class="nav-item" data-view="transformation"><span class="nav-icon">⤳</span> Transformation</button>
+        <button class="nav-item" data-view="testing"><span class="nav-icon">☑</span> Verification & testing</button>
+        <button class="nav-item" data-view="release"><span class="nav-icon">⇧</span> Release & operations</button>
+      </nav>
+      <div class="nav-label artifacts-nav-label">KNOWLEDGE & OUTPUTS</div>
+      <nav class="main-nav">
+        <button class="nav-item" data-view="artifacts"><span class="nav-icon">▤</span> Artifact library <span class="nav-count" id="artifact-nav-count">00</span></button>
+        <button class="nav-item" data-view="traceability"><span class="nav-icon">⌁</span> Traceability</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="security-note"><span class="shield">◈</span><div><strong>Local-first prototype</strong><small>Uploaded source stays in this browser.</small></div></div>
+        <div class="user-profile"><div class="avatar">SR</div><div><strong>Workspace owner</strong><small>Prototype environment</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button><span>Workspaces</span><i>/</i><strong>Northstar Commerce</strong></div>
+        <div class="topbar-actions"><span class="environment-pill"><b></b> DEMO ENVIRONMENT</span><button class="icon-button" id="help-button" title="Prototype notes">?</button><button class="primary-button compact" id="generate-all-top">Generate artifacts <span>✦</span></button></div>
+      </header>
+      <div class="content-wrap">
+        <section class="page-heading" id="page-heading">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> MODERNIZATION PROGRAMME <span class="mono">/ TM-001</span></div><h1>Command centre</h1><p>One workspace to understand, modernize and prove your legacy system.</p></div>
+          <div class="heading-meta"><div class="meta-line"><span>PROJECT STATUS</span><strong><b class="status-dot"></b> Discovery in progress</strong></div><div class="meta-line"><span>LAST UPDATED</span><strong id="last-updated">Just now</strong></div></div>
+        </section>
+
+        <section class="view active" id="view-overview">
+          <div class="hero-panel">
+            <div class="hero-copy"><div class="hero-kicker">YOUR MODERNIZATION JOURNEY</div><h2>From legacy complexity<br />to <em>engineering clarity.</em></h2><p>Transmate connects source evidence, business understanding, target architecture, transformation and verification — with traceable deliverables at every stage.</p><div class="hero-actions"><button class="primary-button" data-go="intake">Continue discovery <span>↗</span></button><button class="text-button" data-go="artifacts">Explore generated artifacts <span>→</span></button></div></div>
+            <div class="hero-graphic" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="core-node"><div class="core-glyph">T</div><b>TRANSMATE</b><small>ENGINEERING INTELLIGENCE</small></div><div class="satellite sat-a">CODE</div><div class="satellite sat-b">DESIGN</div><div class="satellite sat-c">TEST</div><div class="satellite sat-d">DOCS</div><div class="graphic-line"></div></div>
+          </div>
+          <div class="section-head"><div><div class="section-kicker">PROGRAMME SNAPSHOT</div><h3>Modernization at a glance</h3></div><span class="demo-tag">ILLUSTRATIVE DATA</span></div>
+          <div class="metric-grid" id="overview-metrics">
+            <article class="metric-card"><div class="metric-top"><span>Source files</span><span class="metric-icon blue">⌘</span></div><strong id="metric-files">06</strong><small>Across <b id="metric-languages">3 languages</b></small></article>
+            <article class="metric-card"><div class="metric-top"><span>Components detected</span><span class="metric-icon violet">◫</span></div><strong id="metric-components">08</strong><small>Candidate modules & services</small></article>
+            <article class="metric-card"><div class="metric-top"><span>Candidate business rules</span><span class="metric-icon amber">◇</span></div><strong id="metric-rules">07</strong><small>Require domain-owner validation</small></article>
+            <article class="metric-card"><div class="metric-top"><span>Artifacts prepared</span><span class="metric-icon green">▤</span></div><strong id="metric-artifacts">00</strong><small>Versioned in this workspace</small></article>
+          </div>
+          <div class="overview-grid">
+            <section class="panel journey-panel"><div class="panel-heading"><div><div class="section-kicker">STAGE CONTROL</div><h3>Transformation journey</h3></div><span class="quiet-pill">8 stages</span></div><div class="journey-list" id="journey-list"></div></section>
+            <section class="panel insight-panel"><div class="panel-heading"><div><div class="section-kicker">INTELLIGENCE BRIEF</div><h3>What we know so far</h3></div><span class="live-indicator"><i></i> Evidence-led</span></div><div class="insight-highlight"><span class="highlight-icon">✦</span><div><strong id="insight-title">Legacy order processing</strong><p id="insight-summary">A mixed Java/J2EE and COBOL workload with relational database dependencies.</p></div></div><div class="insight-list" id="insight-list"></div><button class="panel-link" data-go="intake">Review discovery findings <span>→</span></button></section>
+          </div>
+          <div class="panel recent-panel"><div class="panel-heading"><div><div class="section-kicker">WORKSPACE ACTIVITY</div><h3>Recent engineering outputs</h3></div><button class="subtle-button" data-go="artifacts">View artifact library →</button></div><div id="recent-artifacts" class="recent-artifacts"><div class="empty-inline">No generated artifacts yet. Start by generating the document pack.</div></div></div>
+        </section>
+
+        <section class="view" id="view-intake">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 01 · DISCOVERY</div><h2>Bring your legacy system into focus.</h2><p>Upload source files and supporting technical material. Transmate analyses local text content and builds an initial evidence register.</p></div><span class="stage-status"><i></i> Discovery workspace</span></div>
+          <div class="intake-grid">
+            <section class="panel upload-panel"><div class="panel-heading"><div><div class="section-kicker">SOURCE INTAKE</div><h3>Application repository</h3></div><span class="quiet-pill">Local processing</span></div><label class="drop-zone" id="drop-zone"><input type="file" id="file-input" multiple accept=".java,.jsp,.jspx,.xml,.properties,.sql,.cbl,.cob,.cpy,.jcl,.md,.txt,.json,.yaml,.yml,.py,.cs,.vb,.js,.ts,.html,.sh,.cfg,.ini" /><span class="upload-symbol">↥</span><strong>Drop source files here or <u>browse files</u></strong><small>Java, J2EE, COBOL, JCL, SQL, .NET, Python, configuration and text files · 5 MB per file</small><span class="local-badge">◈ FILES ARE PROCESSED IN YOUR BROWSER</span></label><div class="file-toolbar"><strong>Indexed source files <span id="file-count-label">6</span></strong><div><button class="subtle-button" id="add-files-button">+ Add files</button><button class="subtle-button" id="load-sample-button">Load sample</button><button class="subtle-button danger-text" id="clear-files-button">Clear</button></div></div><div class="file-list" id="file-list"></div><div class="intake-foot"><span id="intake-size">—</span><span>Text-based source intake · ZIP archives not unpacked in this prototype</span></div></section>
+            <section class="panel discovery-panel"><div class="panel-heading"><div><div class="section-kicker">ANALYSIS CONTROLS</div><h3>Discover system intelligence</h3></div><span class="ai-chip">RULE-BASED ENGINE</span></div><p class="panel-description">Run deterministic, local heuristics to identify technologies, components, business-rule candidates and modernization signals. Findings are hypotheses until reviewed.</p><div class="analysis-options"><div><span class="option-icon">⌘</span><div><strong>Technology fingerprinting</strong><small>Languages, frameworks, data stores and integrations</small></div><span class="checkmark">✓</span></div><div><span class="option-icon">◇</span><div><strong>Functional signal extraction</strong><small>Candidate rules, workflows and data operations</small></div><span class="checkmark">✓</span></div><div><span class="option-icon">⌁</span><div><strong>Dependency and risk signals</strong><small>Imports, database references and technical debt cues</small></div><span class="checkmark">✓</span></div></div><button class="primary-button full-width" id="run-analysis">Run discovery analysis <span>✦</span></button><div class="analysis-disclaimer">This prototype uses transparent pattern-based analysis, not an LLM, compiler-grade parser or complete call-graph engine.</div><div class="analysis-result" id="analysis-result"></div></section>
+          </div>
+          <div class="panel findings-panel"><div class="panel-heading"><div><div class="section-kicker">DISCOVERY OUTPUT</div><h3>Evidence register</h3></div><span class="quiet-pill" id="evidence-count">Sample evidence · 12 items</span></div><div id="discovery-findings" class="findings-grid"></div></div>
+        </section>
+
+        <section class="view" id="view-functional">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 02 · FUNCTIONAL RECOVERY</div><h2>Recover what the system does.</h2><p>Turn source-level signals into reviewable business capabilities, rules, workflows and functional requirements.</p></div><button class="primary-button" id="generate-functional">Generate functional pack <span>✦</span></button></div>
+          <div class="functional-summary" id="functional-summary"></div>
+          <div class="two-column-panels"><section class="panel"><div class="panel-heading"><div><div class="section-kicker">CANDIDATE BUSINESS RULES</div><h3>Rules recovered from source</h3></div><span class="quiet-pill">Human validation required</span></div><div id="business-rules" class="rule-list"></div></section><section class="panel"><div class="panel-heading"><div><div class="section-kicker">FUNCTIONAL CAPABILITIES</div><h3>Candidate capability map</h3></div></div><div id="capability-map" class="capability-list"></div></section></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">REQUIREMENT REGISTER</div><h3>Functional requirements</h3></div><button class="subtle-button" data-go="traceability">Open traceability →</button></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Requirement statement</th><th>Evidence</th><th>Confidence</th><th>Status</th></tr></thead><tbody id="requirements-table"></tbody></table></div></div>
+        </section>
+
+        <section class="view" id="view-architecture">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 03 · SOLUTION ARCHITECTURE</div><h2>Design the future state.</h2><p>Explore the current-state structure and a proposed modernization direction. Diagrams are generated as editable Mermaid source.</p></div><button class="primary-button" id="download-architecture">Download diagram <span>↓</span></button></div>
+          <div class="architecture-layout"><section class="panel diagram-panel"><div class="panel-heading"><div><div class="section-kicker">CURRENT-STATE VIEW · AS-IS</div><h3>Recovered application landscape</h3></div><span class="quiet-pill">Conceptual · evidence-led</span></div><div class="diagram-canvas" id="current-diagram"></div><div class="diagram-caption"><span><i class="legend-square blue-square"></i> Application module</span><span><i class="legend-square amber-square"></i> Data store</span><span><i class="legend-square green-square"></i> Batch / external</span></div></section><section class="panel target-panel"><div class="panel-heading"><div><div class="section-kicker">PROPOSED TARGET VIEW · TO-BE</div><h3>Modernization direction</h3></div><span class="proposed-tag">PROPOSAL</span></div><div class="target-stack"><div class="target-node edge-node"><span>01</span><div><b>API & experience layer</b><small>REST APIs · Web experience · Identity boundary</small></div></div><div class="target-connector">↓</div><div class="target-node service-node"><span>02</span><div><b>Domain services</b><small>Order · Customer · Pricing · Fulfilment</small></div></div><div class="target-connector">↓</div><div class="target-node data-node"><span>03</span><div><b>Data & integration layer</b><small>Managed relational store · Event / batch adapters</small></div></div><div class="target-connector">↓</div><div class="target-node platform-node"><span>04</span><div><b>Platform & operations</b><small>Observability · CI/CD · Secrets · Resilience</small></div></div></div><div class="target-note"><b>Architecture decision pending</b><p>Validate domain boundaries, transaction semantics, integration contracts and operational NFRs before selecting a final topology.</p></div></section></div>
+          <div class="two-column-panels"><section class="panel"><div class="panel-heading"><div><div class="section-kicker">DESIGN DECISIONS</div><h3>Architecture decision records</h3></div></div><div id="adr-list" class="decision-list"></div></section><section class="panel"><div class="panel-heading"><div><div class="section-kicker">DESIGN COVERAGE</div><h3>Documents to baseline</h3></div></div><div id="design-coverage" class="coverage-list"></div></section></div>
+        </section>
+
+        <section class="view" id="view-nfr">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 04 · QUALITY ATTRIBUTES & PLANNING</div><h2>Define how the system must perform.</h2><p>Capture measurable non-functional requirements, modernization choices and delivery dependencies before implementation.</p></div><button class="primary-button" id="generate-nfr">Generate NFR & plan <span>✦</span></button></div>
+          <div class="nfr-grid" id="nfr-grid"></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">MODERNIZATION STRATEGY</div><h3>Candidate approach by workstream</h3></div><span class="quiet-pill">Decision support · not an auto-decision</span></div><div class="table-wrap"><table><thead><tr><th>Workstream</th><th>Candidate approach</th><th>Key dependency</th><th>Decision status</th></tr></thead><tbody id="strategy-table"></tbody></table></div></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">DELIVERY ROADMAP</div><h3>Suggested sequence</h3></div></div><div class="roadmap" id="roadmap"></div></div>
+        </section>
+
+        <section class="view" id="view-transformation">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 05 · CONTROLLED TRANSFORMATION</div><h2>Modernize in evidence-backed increments.</h2><p>Plan the transformation, inspect proposed mappings and keep generated changes isolated until they pass review and verification.</p></div><span class="stage-status pending"><i></i> Execution adapter not connected</span></div>
+          <div class="transformation-banner"><div class="banner-icon">⤳</div><div><strong>Transformation planning is available in this prototype.</strong><p>Actual code rewriting, build execution, Git branch creation and pull-request delivery are not connected yet.</p></div><span class="not-connected">NOT CONNECTED</span></div>
+          <div class="two-column-panels"><section class="panel"><div class="panel-heading"><div><div class="section-kicker">TRANSFORMATION BACKLOG</div><h3>Candidate engineering work</h3></div><span class="quiet-pill">Prioritized draft</span></div><div id="transformation-backlog" class="backlog-list"></div></section><section class="panel"><div class="panel-heading"><div><div class="section-kicker">SOURCE → TARGET</div><h3>Transformation mapping</h3></div></div><div id="mapping-list" class="mapping-list"></div></section></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">EXECUTION SAFEGUARDS</div><h3>Required controls before autonomous execution</h3></div></div><div class="guardrail-grid"><div><span>01</span><b>Isolated workspace</b><small>Ephemeral worker, bounded filesystem and resource limits.</small></div><div><span>02</span><b>Deterministic checks</b><small>Parser, formatter, compiler, static analysis and reproducible builds.</small></div><div><span>03</span><b>Evidence-linked changes</b><small>Every modification tied to requirement, rule and source location.</small></div><div><span>04</span><b>Human-controlled delivery</b><small>No protected-branch writes or production deployment without approval.</small></div></div></div>
+        </section>
+
+        <section class="view" id="view-testing">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 06 · VERIFICATION</div><h2>Prove behaviour, not just compilation.</h2><p>Build a verification strategy that connects business requirements to test cases, execution evidence and unresolved gaps.</p></div><button class="primary-button" id="download-tests">Export test cases <span>↓</span></button></div>
+          <div class="test-summary" id="test-summary"></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">FUNCTIONAL TEST CATALOGUE</div><h3>Generated candidate test cases</h3></div><span class="quiet-pill">Draft · not executed</span></div><div class="table-wrap"><table><thead><tr><th>Test ID</th><th>Scenario</th><th>Expected result</th><th>Linked requirement</th><th>Priority</th></tr></thead><tbody id="test-cases-table"></tbody></table></div></div>
+          <div class="two-column-panels"><section class="panel"><div class="panel-heading"><div><div class="section-kicker">VALIDATION STRATEGY</div><h3>Verification layers</h3></div></div><div id="verification-layers" class="verification-list"></div></section><section class="panel"><div class="panel-heading"><div><div class="section-kicker">EQUIVALENCE PROOF</div><h3>Legacy vs modernized</h3></div></div><div class="equivalence-box"><div class="equivalence-icon">⇄</div><b>Behavioural comparison is a release gate</b><p>Run equivalent input scenarios against both systems, normalize permitted differences, compare outputs and retain execution evidence.</p><span class="quiet-pill">Requires runnable legacy and target environments</span></div></section></div>
+        </section>
+
+        <section class="view" id="view-release">
+          <div class="view-intro"><div><div class="section-kicker">STAGE 07 · RELEASE & OPERATIONS</div><h2>Prepare for a controlled transition.</h2><p>Produce the deployment, cutover, rollback and operational handover materials required for production readiness.</p></div><button class="primary-button" id="generate-release">Generate release pack <span>✦</span></button></div>
+          <div class="release-grid" id="release-grid"></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">PROPOSED DEPLOYMENT TOPOLOGY</div><h3>Environment and delivery view</h3></div><span class="proposed-tag">CONCEPTUAL</span></div><div class="deployment-diagram" id="deployment-diagram"></div></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">PRODUCTION READINESS</div><h3>Go-live checklist</h3></div></div><div class="checklist-grid" id="release-checklist"></div></div>
+        </section>
+
+        <section class="view" id="view-artifacts">
+          <div class="view-intro"><div><div class="section-kicker">ENGINEERING KNOWLEDGE REPOSITORY</div><h2>Every decision leaves an artifact.</h2><p>Generate, inspect and export the documentation set — with provenance, status and links back to project evidence.</p></div><button class="primary-button" id="generate-artifact-pack">Generate full artifact pack <span>✦</span></button></div>
+          <div class="artifact-stats" id="artifact-stats"></div>
+          <div class="artifact-layout"><section class="panel artifact-list-panel"><div class="artifact-toolbar"><div class="filter-tabs" id="artifact-filters"><button class="filter-tab active" data-filter="all">All <span id="filter-count-all">0</span></button><button class="filter-tab" data-filter="functional">Functional</button><button class="filter-tab" data-filter="architecture">Architecture</button><button class="filter-tab" data-filter="quality">Quality</button><button class="filter-tab" data-filter="delivery">Delivery</button></div><button class="subtle-button" id="download-all">↓ Export pack</button></div><div id="artifact-list" class="artifact-list"><div class="empty-state"><div class="empty-icon">▤</div><h3>Your artifact library is ready</h3><p>Generate the full pack to create specifications, designs, diagrams and test materials.</p></div></div></section><section class="panel artifact-preview-panel"><div class="panel-heading"><div><div class="section-kicker">DOCUMENT PREVIEW</div><h3 id="preview-title">Select an artifact</h3></div><span class="quiet-pill" id="preview-format">—</span></div><div class="preview-meta" id="preview-meta">Choose a generated document from the library to inspect its contents.</div><pre class="artifact-preview" id="artifact-preview"><div class="preview-empty">Document content will appear here.</div></pre><div class="preview-actions" id="preview-actions"><button class="subtle-button" id="copy-artifact" disabled>Copy content</button><button class="primary-button compact" id="download-artifact" disabled>Download ↧</button></div></section></div>
+        </section>
+
+        <section class="view" id="view-traceability">
+          <div class="view-intro"><div><div class="section-kicker">CROSS-LIFECYCLE TRACEABILITY</div><h2>Connect requirements to proof.</h2><p>Trace business needs through design, transformation and verification. Unlinked items remain visible as engineering gaps.</p></div><button class="subtle-button" data-go="artifacts">Open artifact library →</button></div>
+          <div class="trace-summary" id="trace-summary"></div>
+          <div class="panel"><div class="panel-heading"><div><div class="section-kicker">REQUIREMENT TRACEABILITY MATRIX</div><h3>Source → requirement → design → test</h3></div><span class="quiet-pill">Illustrative mapping</span></div><div class="table-wrap"><table><thead><tr><th>Requirement</th><th>Source evidence</th><th>Design reference</th><th>Test coverage</th><th>Trace status</th></tr></thead><tbody id="trace-table"></tbody></table></div></div>
+        </section>
+
+        <footer class="app-footer"><span>TRANSMATE <b>·</b> PROTOTYPE 0.1.0</span><span>Evidence first. Transformation under control.</span><span>Local-first demo <i></i></span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <div class="modal-backdrop" id="help-modal" hidden><div class="modal"><div class="modal-heading"><div><div class="section-kicker">PROTOTYPE BOUNDARIES</div><h3>What Transmate does today</h3></div><button class="icon-button" id="close-help">×</button></div><p>This is a local-first, browser-based product prototype. It demonstrates the workflow, rule-based source discovery, candidate business requirements, diagram source and document artifact generation.</p><ul><li>Uploaded text files are processed in the browser and saved in browser local storage.</li><li>Discovery uses heuristics; it is not a compiler-grade parser, full semantic engine or LLM agent system.</li><li>Generated requirements, designs, NFRs and test cases are drafts that require engineering and business-owner review.</li><li>Code transformation, build/test execution, GitHub integration, server-side persistence, authentication and deployment are not connected.</li></ul><button class="primary-button full-width" id="close-help-cta">Understood</button></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
