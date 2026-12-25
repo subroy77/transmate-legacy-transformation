@@ -80,3 +80,17 @@ transmate/
 ## License
 
 Prototype source is provided for evaluation and further development. Add a project license before external distribution.
+
+
+## Cloudflare demo deployment
+
+The demo is packaged as **Cloudflare Workers Static Assets**. Wrangler serves only the three files under `public/`; the source documentation, tests and repository metadata remain outside the deployed asset directory.
+
+To enable deployment from GitHub:
+
+1. In the repository, open **Settings → Environments → production** (create the environment if needed).
+2. Add these environment secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Do not commit either value to the repository.
+3. Open **Actions → Deploy Transmate to Cloudflare Workers → Run workflow** and select `main`.
+4. After a successful run, use the `workers.dev` URL printed in the deployment log. Changes to files under `public/` will trigger subsequent deployments.
+
+The workflow uses Wrangler 4 and the Worker name `transmate-legacy-transformation`. No build command or application package installation is needed.
